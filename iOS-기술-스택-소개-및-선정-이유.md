@@ -16,3 +16,22 @@ UI로직은 ViewModel에 집중시켜 역할을 명확히 구분하였습니다.
 
 # Combine
 Popcorn팀은 비동기 처리를 위해 Combine을 선택하였습니다.  
+대표적인 비동기 처리 라이브러리 혹은 프레임워크로는 RxSwift와 Combine이 존재합니다.  
+RxSwift는 MS에서 개발한 Third-party 라이브러리이고, Combine은 애플에서 개발한 First-party 프레임워크입니다.  
+
+둘 중 어느 것을 사용할지에 대한 고민을 하던 중 RxSwift와 비교해 Combine의 장점이 많다는 것을 알게 되었습니다.
+
+RxSwift는 대표적인 비동기 처리 라이브러리로서 현업에서 많이 사용되고 있었습니다.  
+그러나 Combine은 First-party 프레임워크로서 **플랫폼 전반에 걸친 호환성**, **최적화된 성능**, **보편성**, **러닝커브** 등의 장점이 있었습니다.
+
+
+특히 성능적인 측면에서 큰 차이가 있었습니다.
+
+1부터 10,000까지의 값들에 2를 곱하는 작업을 100회 수행하는 command line tools 프로젝트에서 Instruments를 통해 성능을 측정한 결과는 다음과 같습니다.  
+![image](https://github.com/user-attachments/assets/916a923b-30d5-429f-aa7c-9d84a75ea577)
+> 좌측 상단부터 시계방향으로, 할당된 후 해제되지 않고 계속 유지되고 있는 메모리 블록, 할당된 총 메모리의 양, 발생한 메모리 할당 횟수, 작업 완료까지 걸린 시간
+
+따라서 다양한 장점을 얻기 위해 Combine을 채택하였습니다.
+
+> **레퍼런스**
+> https://techblog.gccompany.co.kr/여기어때-ios-앱의-네트워크-모듈-화면-로딩-기능-개선에-대해-6b33aea0f0c5
