@@ -3,11 +3,11 @@
 - MVVM-CleanArchitecture
 - Combine
 
-# MVVM_CleanArchitecture
+# MVVM + CleanArchitecture
 ### MVVM
 정보 제공 플랫폼과 채팅 기능을 포함하는 프로젝트의 특성상 구현할 기능들이 많았습니다. 따라서 각각의 뷰가 복잡하였고, 뷰컨트롤러가 비대해지는 상황을 우려하였습니다.  
 이를 해결하기 위해 MVVM 아키텍처를 도입하였습니다. UI를 담당하는 뷰와 그 뷰를 위한 데이터 및 로직을 뷰모델로 분리하는 MVVM을 도입하였습니다. 그러나 MVVM도 뷰모델에 많은 로직이 집중되어 뷰모델이 비대해진다는 단점이 있습니다.
-### CleanArchitecture
+### Clean Architecture
 이와 같은 문제를 해결하기 위해 클린 아키텍처를 도입하여 시스템을 계층별로 관심사를 분리하였습니다.  
 비즈니스 로직은 UseCase 계층에서 처리하도록 하였고,  
 서버 통신 및 데이터 처리는 Repository 계층에서 처리하고,  
