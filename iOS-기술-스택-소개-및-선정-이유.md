@@ -26,12 +26,11 @@ RxSwift는 대표적인 비동기 처리 라이브러리로서 현업에서 많�
 
 
 특히 성능적인 측면에서 큰 차이가 있었습니다.
+> **레퍼런스**  
+> https://techblog.gccompany.co.kr/여기어때-ios-앱의-네트워크-모듈-화면-로딩-기능-개선에-대해-6b33aea0f0c5
 
 1부터 10,000까지의 값들에 2를 곱하는 작업을 100회 수행하는 command line tools 프로젝트에서 Instruments를 통해 성능을 측정한 결과는 다음과 같습니다.  
 ![image](https://github.com/user-attachments/assets/916a923b-30d5-429f-aa7c-9d84a75ea577)
 > 좌측 상단부터 시계방향으로, 할당된 후 해제되지 않고 계속 유지되고 있는 메모리 블록, 할당된 총 메모리의 양, 발생한 메모리 할당 횟수, 작업 완료까지 걸린 시간
 
 따라서 다양한 장점을 얻기 위해 Combine을 채택하였습니다.
-
-> **레퍼런스**
-> https://techblog.gccompany.co.kr/여기어때-ios-앱의-네트워크-모듈-화면-로딩-기능-개선에-대해-6b33aea0f0c5
