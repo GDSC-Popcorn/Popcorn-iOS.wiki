@@ -6,8 +6,8 @@
 - [컨벤션](https://github.com/GDSC-Popcorn/Popcorn-iOS/wiki/컨벤션)
 - [PR 컨벤션](https://github.com/GDSC-Popcorn/Popcorn-iOS/wiki/PR-컨벤션)
 - [커밋 컨벤션](https://github.com/GDSC-Popcorn/Popcorn-iOS/wiki/커밋-컨벤션)
-# 학습 기록
-## 성훈
+# ✏️ 학습 기록
+## 🦁 성훈
 ## 👾 민우
 - [모노 레포 vs 멀티 레포 뭐가 좋을까?](https://github.com/GDSC-Popcorn/Popcorn-iOS/wiki/%5B학습기록%5D-모노-레포-vs-멀티-레포-뭐가-좋을까%3F)
 - [백로그란?](https://github.com/GDSC-Popcorn/Popcorn-iOS/wiki/백로그란%3F)
@@ -15,7 +15,7 @@
 - [UICollectionViewCompositionalLayout 공식문서 정리](https://github.com/GDSC-Popcorn/Popcorn-iOS/wiki/%5B학습-기록%5D-UICollectionViewCompositionalLayout-공식문서-정리)
 - [Deep Link & Universal Link가 머에여..?](https://github.com/GDSC-Popcorn/Popcorn-iOS/wiki/%5B학습-기록%5D-Deep-Link-&-Universal-Link가-머에여..%3F)
 # 🖥️ 개발 기록
-## 성훈
+## 🦁 성훈
 ## 👾 민우
 - [Swift Lint 적용기](https://velog.io/@gration77/Popcorn-Swift-Lint-적용기)
 - [iOS CI 적용기 with GitHub Actions](https://velog.io/@gration77/Popcorn-iOS-CI-적용기)
