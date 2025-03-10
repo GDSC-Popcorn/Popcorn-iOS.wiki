@@ -1,4 +1,6 @@
-# 🍿  "당신을 위한 팝업스토어" Popcorn
+# 🍿 당신을 위한 팝업스토어 "Popcorn"
+<img src="https://github.com/user-attachments/assets/b3063ca0-93ac-4a28-b55d-8cbeff15ddd6" width=40%>  
+
 ## "관심사 기반, 위치 기반 팝업스토어 추천 플랫폼"
 
 관심사를 선택하고, 이에 맞는 팝업스토어를 추천 받을 수 있어요!
