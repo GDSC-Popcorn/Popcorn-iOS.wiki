@@ -13,6 +13,11 @@
 - [백로그란?](https://github.com/GDSC-Popcorn/Popcorn-iOS/wiki/백로그란%3F)
 - [CI 적용을 위해 GitHub Actions 알아보기](https://github.com/GDSC-Popcorn/Popcorn-iOS/wiki/%5B학습-기록%5D-CI-적용을-위해-GitHub-Action-알아보기)
 - [UICollectionViewCompositionalLayout 공식문서 정리](https://github.com/GDSC-Popcorn/Popcorn-iOS/wiki/%5B학습-기록%5D-UICollectionViewCompositionalLayout-공식문서-정리)
-# 개발 기록
+- [Deep Link & Universal Link가 머에여..?](https://github.com/GDSC-Popcorn/Popcorn-iOS/wiki/%5B학습-기록%5D-Deep-Link-&-Universal-Link가-머에여..%3F)
+# 🖥️ 개발 기록
 ## 성훈
 ## 👾 민우
+- [Swift Lint 적용기](https://velog.io/@gration77/Popcorn-Swift-Lint-적용기)
+- [iOS CI 적용기 with GitHub Actions](https://velog.io/@gration77/Popcorn-iOS-CI-적용기)
+- [MVVM Clean Architecture의 선택 이유](https://velog.io/@gration77/Popcorn-CleanArchitecture)
+- [UICollectionViewCompositionalLayout을 적용한 메인화면 구현기](https://velog.io/@gration77/Popcorn-UICollectionViewCompositionalLayout-도입-bx2rutal)
