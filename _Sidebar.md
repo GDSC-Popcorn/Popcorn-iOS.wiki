@@ -16,6 +16,7 @@
 - [Deep Link & Universal Link가 머에여..?](https://github.com/GDSC-Popcorn/Popcorn-iOS/wiki/%5B학습-기록%5D-Deep-Link-&-Universal-Link가-머에여..%3F)
 # 🖥️ 개발 기록
 ## 🦁 성훈
+- [ 카카오 소셜로그인 해보기](https://velog.io/@ksnughnu/팝콘개발기록-카카오-소셜로그인-해보기)
 ## 👾 민우
 - [Swift Lint 적용기](https://velog.io/@gration77/Popcorn-Swift-Lint-적용기)
 - [iOS CI 적용기 with GitHub Actions](https://velog.io/@gration77/Popcorn-iOS-CI-적용기)
