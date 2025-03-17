@@ -17,6 +17,9 @@
 # 🖥️ 개발 기록
 ## 🦁 성훈
 - [ 카카오 소셜로그인 해보기](https://velog.io/@ksnughnu/팝콘개발기록-카카오-소셜로그인-해보기)
+- [멋진 사용자의 토큰 관리해보기](https://velog.io/@ksnughnu/팝콘개발기록-멋진-사용자의-토큰-관리해보기)
+- [네트워크 레이어 없이 로그인 API연동 해보기](https://velog.io/@ksnughnu/팝콘개발기록-네트워크-레이어-없이-로그인-API연동-해보기)
+- [DIContainer를 사용해보자](https://velog.io/@ksnughnu/팝콘개발기록-DIContainer를-사용해보자)
 ## 👾 민우
 - [Swift Lint 적용기](https://velog.io/@gration77/Popcorn-Swift-Lint-적용기)
 - [iOS CI 적용기 with GitHub Actions](https://velog.io/@gration77/Popcorn-iOS-CI-적용기)
