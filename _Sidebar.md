@@ -25,3 +25,5 @@
 - [iOS CI 적용기 with GitHub Actions](https://velog.io/@gration77/Popcorn-iOS-CI-적용기)
 - [MVVM Clean Architecture의 선택 이유](https://velog.io/@gration77/Popcorn-CleanArchitecture)
 - [UICollectionViewCompositionalLayout을 적용한 메인화면 구현기](https://velog.io/@gration77/Popcorn-UICollectionViewCompositionalLayout-도입-bx2rutal)
+- [Sign in with Apple을 위한 기본 설정](https://branch-cheque-736.notion.site/Sign-in-with-Apple-1a0b725a066580af9edfcf80cb870c65?pvs=4)
+- [애플 개발자 계정 팀원과 공유하기](https://branch-cheque-736.notion.site/1a5b725a06658082a20be63bba6cf7e2?pvs=4)
